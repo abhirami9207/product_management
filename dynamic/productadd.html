@@ -1,0 +1,46 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'productadd.css' %}">
+<form class="form" method="post">
+    {% csrf_token %}
+    <p class="title">Add product details </p>
+    <p class="message">enetr full details of the product </p>
+    <div class="flex">
+        <label>
+            <input required="" placeholder="" name="pid" type="text" class="input">
+            <span>Product ID</span>
+        </label>
+    </div>
+    <div class="flex"> <label>
+            <input required="" placeholder="" name="pn" type="text" class="input">
+            <span>Product Name</span>
+        </label></div>
+    <div class="flex"> <label>
+            <input required="" placeholder="" name="ct" type="text" class="input">
+            <span>Category</span>
+        </label></div>
+    <div class="flex"> <label>
+            <input required="" placeholder="" name="sn" type="text" class="input">
+            <span>Supplier Name</span>
+        </label></div>
+    <div class="flex"> <label>
+            <input required="" placeholder="" name="pp" type="text" class="input">
+            <span>Purchase Price</span>
+        </label></div>
+    <div class="flex"> <label>
+            <input required="" placeholder="" name="sp" type="text" class="input">
+            <span>Selling Price</span>
+        </label></div>
+    <div class="flex"></div> <label>
+        <input required="" placeholder="" name="qn" type="text" class="input">
+        <span>Quantity In Stock</span>
+    </label></div>
+    <div class="flex"><label>
+            <input required="" placeholder="" name="ds" type="text" class="input">
+            <span>Discount</span>
+        </label>
+    </div>
+
+
+    <button class="submit">Submit</button>
+
+</form>

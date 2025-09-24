@@ -1,0 +1,22 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'login.css' %}">
+<form class="form" method="post">
+    {% csrf_token %}
+    <p class="title">Register </p>
+    <p class="message">Signup now and get full access to our app. </p>
+        <div class="flex">
+ 
+    <label>
+        <input required="" placeholder="" type="email" name="em" class="input">
+        <span>Email</span>
+    </label> 
+        </div>
+    <label>
+        <input required="" placeholder="" type="password" name="pw"  class="input">
+        <span>Password</span>
+    </label>
+    
+    <button class="submit">Submit</button>
+    <h1>{{msg}}</h1>
+    <p class="signin">new user ? <a href="reg">Register</a> </p>
+</form>

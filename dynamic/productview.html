@@ -1,0 +1,17 @@
+{% for m in data %}
+<center>
+    <h1>PRODUCT</h1>
+    <h2>PRODUCT NAME:{{m.productname}}</h2>
+    <h2>CATEGORY:{{m.category}}</h2>
+    <h2>SUPPLIER NAME:{{m.suppliername}}</h2>
+    <h2>PURCHASE PRICE:{{m.purchaseprice}}</h2>
+    <h2>SELLING PRICE:{{m.sellingprice}}</h2>
+    <h2>QUANTITY IN STOCK:{{m.quantity}}</h2>
+    <h2>DISCOUNT:{{m.discount}}</h2>
+    {% endfor %}
+    <h2>---------------------------</h2>
+    <h2>TOTAL STOCK VALUE(PURCHASE):{{totalStockValue}}</h2>
+    <h2>TOTAL SALES VALUE(AFTER DISCOUNT):{{totalSalesValue}}</h2>
+    <h2>PROFIT MARGIN:{{profitMargin}}</h2>
+    <h2>STATUS:{{status}}</h2>
+</center>
